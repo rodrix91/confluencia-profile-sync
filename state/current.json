@@ -5,19 +5,19 @@
     "collections": {
       "github": {
         "status": "fresh",
-        "lastAttemptAt": "2026-11-30T23:38:00Z",
-        "lastValidatedAt": "2026-11-30T23:38:00Z",
-        "lastSuccessfulFetchAt": "2026-11-30T23:38:00Z",
+        "lastAttemptAt": "2026-12-02T08:12:56Z",
+        "lastValidatedAt": "2026-12-02T08:12:56Z",
+        "lastSuccessfulFetchAt": "2026-12-02T08:12:56Z",
         "backoffUntil": null,
         "failure": null,
         "lastGood": {
-          "observedAt": "2026-11-30T23:38:00Z",
+          "observedAt": "2026-12-02T08:12:56Z",
           "records": [
             {
               "remoteId": "1403704823",
               "name": "rodrix91/csv-quality-report",
               "url": "https://github.com/rodrix91/csv-quality-report",
-              "lastActivity": "2026-11-30T14:03:42Z",
+              "lastActivity": "2026-12-01T14:02:03Z",
               "fork": false,
               "archived": false
             },
@@ -25,7 +25,7 @@
               "remoteId": "1403705200",
               "name": "rodrix91/rodrix91",
               "url": "https://github.com/rodrix91/rodrix91",
-              "lastActivity": "2026-11-30T12:24:34Z",
+              "lastActivity": "2026-12-01T12:24:28Z",
               "fork": false,
               "archived": false
             },
@@ -41,7 +41,7 @@
               "remoteId": "1417903289",
               "name": "rodrix91/inventory-policy-lab",
               "url": "https://github.com/rodrix91/inventory-policy-lab",
-              "lastActivity": "2026-11-30T16:37:03Z",
+              "lastActivity": "2026-12-01T14:02:06Z",
               "fork": false,
               "archived": false
             },
@@ -49,7 +49,7 @@
               "remoteId": "1439883873",
               "name": "rodrix91/rodrix-agent-kits",
               "url": "https://github.com/rodrix91/rodrix-agent-kits",
-              "lastActivity": "2026-11-30T07:35:28Z",
+              "lastActivity": "2026-12-01T13:32:30Z",
               "fork": false,
               "archived": false
             },
@@ -57,7 +57,7 @@
               "remoteId": "1441004860",
               "name": "rodrix91/launchlatam",
               "url": "https://github.com/rodrix91/launchlatam",
-              "lastActivity": "2026-11-30T23:21:04Z",
+              "lastActivity": "2026-12-01T01:40:53Z",
               "fork": false,
               "archived": false
             },
@@ -65,7 +65,7 @@
               "remoteId": "1442357592",
               "name": "rodrix91/confluencia-profile-sync",
               "url": "https://github.com/rodrix91/confluencia-profile-sync",
-              "lastActivity": "2026-11-29T18:50:31Z",
+              "lastActivity": "2026-11-30T23:38:02Z",
               "fork": false,
               "archived": false
             },
@@ -98,14 +98,14 @@
             {
               "url": "https://api.github.com/users/rodrix91/repos?type=owner&per_page=100&page=1",
               "next": null,
-              "etag": "W/\"0163b072280289ea8ea20305d6bd71453ad47abc287591a7a1ba9161f9c0d0a7\"",
+              "etag": "W/\"d3929145df1f3e7c24e61c5bee0469cb43f215db167d97ef0fd5f4f60723ad96\"",
               "lastModified": null,
               "records": [
                 {
                   "remoteId": "1442357592",
                   "name": "rodrix91/confluencia-profile-sync",
                   "url": "https://github.com/rodrix91/confluencia-profile-sync",
-                  "lastActivity": "2026-11-29T18:50:31Z",
+                  "lastActivity": "2026-11-30T23:38:02Z",
                   "fork": false,
                   "archived": false
                 },
@@ -113,7 +113,7 @@
                   "remoteId": "1403704823",
                   "name": "rodrix91/csv-quality-report",
                   "url": "https://github.com/rodrix91/csv-quality-report",
-                  "lastActivity": "2026-11-30T14:03:42Z",
+                  "lastActivity": "2026-12-01T14:02:03Z",
                   "fork": false,
                   "archived": false
                 },
@@ -137,7 +137,7 @@
                   "remoteId": "1417903289",
                   "name": "rodrix91/inventory-policy-lab",
                   "url": "https://github.com/rodrix91/inventory-policy-lab",
-                  "lastActivity": "2026-11-30T16:37:03Z",
+                  "lastActivity": "2026-12-01T14:02:06Z",
                   "fork": false,
                   "archived": false
                 },
@@ -145,7 +145,7 @@
                   "remoteId": "1441004860",
                   "name": "rodrix91/launchlatam",
                   "url": "https://github.com/rodrix91/launchlatam",
-                  "lastActivity": "2026-11-30T23:21:04Z",
+                  "lastActivity": "2026-12-01T01:40:53Z",
                   "fork": false,
                   "archived": false
                 },
@@ -169,7 +169,7 @@
                   "remoteId": "1439883873",
                   "name": "rodrix91/rodrix-agent-kits",
                   "url": "https://github.com/rodrix91/rodrix-agent-kits",
-                  "lastActivity": "2026-11-30T07:35:28Z",
+                  "lastActivity": "2026-12-01T13:32:30Z",
                   "fork": false,
                   "archived": false
                 },
@@ -177,27 +177,27 @@
                   "remoteId": "1403705200",
                   "name": "rodrix91/rodrix91",
                   "url": "https://github.com/rodrix91/rodrix91",
-                  "lastActivity": "2026-11-30T12:24:34Z",
+                  "lastActivity": "2026-12-01T12:24:28Z",
                   "fork": false,
                   "archived": false
                 }
               ],
-              "bodySha256": "849f844e1873e4a1706137c8bbfec7293ade40a2ef5c96ebf1f98e19cb3bfbc9"
+              "bodySha256": "eda5ac277ff19ec29a8767f1974c0405071e99ac34cd0cd1747112fb9d611879"
             }
           ],
-          "sha256": "c050b0133c2bb1d496489c5cb696c8058c6a94852b85843b6be37596879f6527"
+          "sha256": "102864f943923456b065b2bd4805dbd153933ba39d449c64bd6182ba7ad62ab2"
         },
         "pending": null
       },
       "gitlab": {
         "status": "unchanged",
-        "lastAttemptAt": "2026-11-30T23:38:00Z",
-        "lastValidatedAt": "2026-11-30T23:38:00Z",
+        "lastAttemptAt": "2026-12-02T08:12:56Z",
+        "lastValidatedAt": "2026-12-02T08:12:56Z",
         "lastSuccessfulFetchAt": "2026-11-23T22:12:05Z",
         "backoffUntil": null,
         "failure": null,
         "lastGood": {
-          "observedAt": "2026-11-30T23:38:00Z",
+          "observedAt": "2026-12-02T08:12:56Z",
           "records": [
             {
               "remoteId": "87234274",
@@ -265,13 +265,13 @@
       },
       "models": {
         "status": "unchanged",
-        "lastAttemptAt": "2026-11-30T23:38:00Z",
-        "lastValidatedAt": "2026-11-30T23:38:00Z",
+        "lastAttemptAt": "2026-12-02T08:12:56Z",
+        "lastValidatedAt": "2026-12-02T08:12:56Z",
         "lastSuccessfulFetchAt": "2026-11-02T00:46:44Z",
         "backoffUntil": null,
         "failure": null,
         "lastGood": {
-          "observedAt": "2026-11-30T23:38:00Z",
+          "observedAt": "2026-12-02T08:12:56Z",
           "records": [],
           "pages": [
             {
@@ -289,13 +289,13 @@
       },
       "datasets": {
         "status": "unchanged",
-        "lastAttemptAt": "2026-11-30T23:38:00Z",
-        "lastValidatedAt": "2026-11-30T23:38:00Z",
+        "lastAttemptAt": "2026-12-02T08:12:56Z",
+        "lastValidatedAt": "2026-12-02T08:12:56Z",
         "lastSuccessfulFetchAt": "2026-11-02T00:46:44Z",
         "backoffUntil": null,
         "failure": null,
         "lastGood": {
-          "observedAt": "2026-11-30T23:38:00Z",
+          "observedAt": "2026-12-02T08:12:56Z",
           "records": [],
           "pages": [
             {
@@ -313,13 +313,13 @@
       },
       "spaces": {
         "status": "unchanged",
-        "lastAttemptAt": "2026-11-30T23:38:00Z",
-        "lastValidatedAt": "2026-11-30T23:38:00Z",
+        "lastAttemptAt": "2026-12-02T08:12:56Z",
+        "lastValidatedAt": "2026-12-02T08:12:56Z",
         "lastSuccessfulFetchAt": "2026-11-26T19:47:13Z",
         "backoffUntil": null,
         "failure": null,
         "lastGood": {
-          "observedAt": "2026-11-30T23:38:00Z",
+          "observedAt": "2026-12-02T08:12:56Z",
           "records": [
             {
               "remoteId": "6ac7b556dbe2c89bbaf9dade",
@@ -2511,7 +2511,7 @@
   "operationalRepositoryId": "1442357592",
   "accepted": {
     "schema": "approved-public-observation-v1",
-    "validatedAt": "2026-11-30T23:38:00Z",
+    "validatedAt": "2026-12-02T08:12:56Z",
     "references": [
       {
         "collection": "github",
@@ -2520,7 +2520,7 @@
         "url": "https://github.com/rodrix91/csv-quality-report",
         "kind": "tool_repository",
         "typeReviewedAt": "2026-10-17",
-        "metadataLastActivity": "2026-11-30T14:03:42Z",
+        "metadataLastActivity": "2026-12-01T14:02:03Z",
         "archived": false
       },
       {
@@ -2530,7 +2530,7 @@
         "url": "https://github.com/rodrix91/rodrix91",
         "kind": "profile",
         "typeReviewedAt": "2026-10-17",
-        "metadataLastActivity": "2026-11-30T12:24:34Z",
+        "metadataLastActivity": "2026-12-01T12:24:28Z",
         "archived": false
       },
       {
@@ -2550,7 +2550,7 @@
         "url": "https://github.com/rodrix91/inventory-policy-lab",
         "kind": "tool_repository",
         "typeReviewedAt": "2026-10-17",
-        "metadataLastActivity": "2026-11-30T16:37:03Z",
+        "metadataLastActivity": "2026-12-01T14:02:06Z",
         "archived": false
       },
       {
@@ -2560,7 +2560,7 @@
         "url": "https://github.com/rodrix91/rodrix-agent-kits",
         "kind": "public_repository",
         "typeReviewedAt": "2026-11-01T23:55:55+00:00",
-        "metadataLastActivity": "2026-11-30T07:35:28Z",
+        "metadataLastActivity": "2026-12-01T13:32:30Z",
         "archived": false
       },
       {
@@ -2570,7 +2570,7 @@
         "url": "https://github.com/rodrix91/launchlatam",
         "kind": "public_repository",
         "typeReviewedAt": "2026-11-01T23:55:55+00:00",
-        "metadataLastActivity": "2026-11-30T23:21:04Z",
+        "metadataLastActivity": "2026-12-01T01:40:53Z",
         "archived": false
       },
       {
@@ -3986,7 +3986,7 @@
     ]
   },
   "lastRun": {
-    "at": "2026-11-30T23:38:00Z",
+    "at": "2026-12-02T08:12:56Z",
     "requests": 6,
     "result": "promoted",
     "issues": [],
