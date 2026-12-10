@@ -5,7 +5,7 @@
     "collections": {
       "github": {
         "status": "review_required",
-        "lastAttemptAt": "2026-12-08T22:02:16Z",
+        "lastAttemptAt": "2026-12-10T01:04:10Z",
         "lastValidatedAt": "2026-12-03T12:50:02Z",
         "lastSuccessfulFetchAt": "2026-12-03T12:50:02Z",
         "backoffUntil": null,
@@ -191,13 +191,13 @@
       },
       "gitlab": {
         "status": "unchanged",
-        "lastAttemptAt": "2026-12-08T22:02:16Z",
-        "lastValidatedAt": "2026-12-08T22:02:16Z",
+        "lastAttemptAt": "2026-12-10T01:04:10Z",
+        "lastValidatedAt": "2026-12-10T01:04:10Z",
         "lastSuccessfulFetchAt": "2026-11-23T22:12:05Z",
         "backoffUntil": null,
         "failure": null,
         "lastGood": {
-          "observedAt": "2026-12-08T22:02:16Z",
+          "observedAt": "2026-12-10T01:04:10Z",
           "records": [
             {
               "remoteId": "87234274",
@@ -265,13 +265,13 @@
       },
       "models": {
         "status": "unchanged",
-        "lastAttemptAt": "2026-12-08T22:02:16Z",
-        "lastValidatedAt": "2026-12-08T22:02:16Z",
+        "lastAttemptAt": "2026-12-10T01:04:10Z",
+        "lastValidatedAt": "2026-12-10T01:04:10Z",
         "lastSuccessfulFetchAt": "2026-11-02T00:46:44Z",
         "backoffUntil": null,
         "failure": null,
         "lastGood": {
-          "observedAt": "2026-12-08T22:02:16Z",
+          "observedAt": "2026-12-10T01:04:10Z",
           "records": [],
           "pages": [
             {
@@ -289,13 +289,13 @@
       },
       "datasets": {
         "status": "unchanged",
-        "lastAttemptAt": "2026-12-08T22:02:16Z",
-        "lastValidatedAt": "2026-12-08T22:02:16Z",
+        "lastAttemptAt": "2026-12-10T01:04:10Z",
+        "lastValidatedAt": "2026-12-10T01:04:10Z",
         "lastSuccessfulFetchAt": "2026-11-02T00:46:44Z",
         "backoffUntil": null,
         "failure": null,
         "lastGood": {
-          "observedAt": "2026-12-08T22:02:16Z",
+          "observedAt": "2026-12-10T01:04:10Z",
           "records": [],
           "pages": [
             {
@@ -313,13 +313,13 @@
       },
       "spaces": {
         "status": "unchanged",
-        "lastAttemptAt": "2026-12-08T22:02:16Z",
-        "lastValidatedAt": "2026-12-08T22:02:16Z",
+        "lastAttemptAt": "2026-12-10T01:04:10Z",
+        "lastValidatedAt": "2026-12-10T01:04:10Z",
         "lastSuccessfulFetchAt": "2026-11-26T19:47:13Z",
         "backoffUntil": null,
         "failure": null,
         "lastGood": {
-          "observedAt": "2026-12-08T22:02:16Z",
+          "observedAt": "2026-12-10T01:04:10Z",
           "records": [
             {
               "remoteId": "6ac7b556dbe2c89bbaf9dade",
@@ -3986,7 +3986,7 @@
     ]
   },
   "lastRun": {
-    "at": "2026-12-08T22:02:16Z",
+    "at": "2026-12-10T01:04:10Z",
     "requests": 6,
     "result": "retained",
     "issues": [
