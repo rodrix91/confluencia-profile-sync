@@ -4,12 +4,15 @@
     "schema": "official-public-collection-cache-v1",
     "collections": {
       "github": {
-        "status": "review_required",
-        "lastAttemptAt": "2026-12-11T03:46:54Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-12T03:40:31Z",
         "lastValidatedAt": "2026-12-03T12:50:02Z",
         "lastSuccessfulFetchAt": "2026-12-03T12:50:02Z",
-        "backoffUntil": null,
-        "failure": null,
+        "backoffUntil": "2026-12-12T04:40:31Z",
+        "failure": {
+          "code": "http_failure",
+          "httpStatus": 403
+        },
         "lastGood": {
           "observedAt": "2026-12-03T12:50:02Z",
           "records": [
@@ -191,13 +194,13 @@
       },
       "gitlab": {
         "status": "unchanged",
-        "lastAttemptAt": "2026-12-11T03:46:54Z",
-        "lastValidatedAt": "2026-12-11T03:46:54Z",
+        "lastAttemptAt": "2026-12-12T03:40:31Z",
+        "lastValidatedAt": "2026-12-12T03:40:31Z",
         "lastSuccessfulFetchAt": "2026-11-23T22:12:05Z",
         "backoffUntil": null,
         "failure": null,
         "lastGood": {
-          "observedAt": "2026-12-11T03:46:54Z",
+          "observedAt": "2026-12-12T03:40:31Z",
           "records": [
             {
               "remoteId": "87234274",
@@ -265,13 +268,13 @@
       },
       "models": {
         "status": "unchanged",
-        "lastAttemptAt": "2026-12-11T03:46:54Z",
-        "lastValidatedAt": "2026-12-11T03:46:54Z",
+        "lastAttemptAt": "2026-12-12T03:40:31Z",
+        "lastValidatedAt": "2026-12-12T03:40:31Z",
         "lastSuccessfulFetchAt": "2026-11-02T00:46:44Z",
         "backoffUntil": null,
         "failure": null,
         "lastGood": {
-          "observedAt": "2026-12-11T03:46:54Z",
+          "observedAt": "2026-12-12T03:40:31Z",
           "records": [],
           "pages": [
             {
@@ -289,13 +292,13 @@
       },
       "datasets": {
         "status": "unchanged",
-        "lastAttemptAt": "2026-12-11T03:46:54Z",
-        "lastValidatedAt": "2026-12-11T03:46:54Z",
+        "lastAttemptAt": "2026-12-12T03:40:31Z",
+        "lastValidatedAt": "2026-12-12T03:40:31Z",
         "lastSuccessfulFetchAt": "2026-11-02T00:46:44Z",
         "backoffUntil": null,
         "failure": null,
         "lastGood": {
-          "observedAt": "2026-12-11T03:46:54Z",
+          "observedAt": "2026-12-12T03:40:31Z",
           "records": [],
           "pages": [
             {
@@ -313,13 +316,13 @@
       },
       "spaces": {
         "status": "unchanged",
-        "lastAttemptAt": "2026-12-11T03:46:54Z",
-        "lastValidatedAt": "2026-12-11T03:46:54Z",
+        "lastAttemptAt": "2026-12-12T03:40:31Z",
+        "lastValidatedAt": "2026-12-12T03:40:31Z",
         "lastSuccessfulFetchAt": "2026-11-26T19:47:13Z",
         "backoffUntil": null,
         "failure": null,
         "lastGood": {
-          "observedAt": "2026-12-11T03:46:54Z",
+          "observedAt": "2026-12-12T03:40:31Z",
           "records": [
             {
               "remoteId": "6ac7b556dbe2c89bbaf9dade",
@@ -3986,12 +3989,12 @@
     ]
   },
   "lastRun": {
-    "at": "2026-12-11T03:46:54Z",
+    "at": "2026-12-12T03:40:31Z",
     "requests": 6,
     "result": "retained",
     "issues": [
-      "github:identity_review_required"
+      "github:source_unavailable"
     ],
-    "newCandidateCount": 9
+    "newCandidateCount": 0
   }
 }
